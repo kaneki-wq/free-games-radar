@@ -11,10 +11,16 @@
     <div class="container header-inner">
       <div>
         <h1>🎮 Free Games Radar</h1>
-        <p class="subtitle">Только игры со 100% скидкой (навсегда) в Steam и Epic Games Store</p>
+        <p class="subtitle">Только игры со 100% скидкой в Steam и Epic Games Store</p>
       </div>
       <div class="status-box">
-        <div>Активно сейчас: <strong id="activeCount">0</strong></div>
+        <div>
+          Новых на главной: <strong id="activeCount">0</strong>
+          <span class="savings-pill" id="savingsSum">~$0</span>
+        </div>
+        <div class="archive-stat">
+          В архиве (раздаётся сейчас): <strong id="archiveActiveCount">0</strong>
+        </div>
         <div class="updated" id="updatedAt">Обновление...</div>
       </div>
     </div>
@@ -23,29 +29,82 @@
   <main class="container">
     <section class="controls">
       <div class="filters" role="group" aria-label="Фильтры">
-        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn active" data-filter="all">Главная</button>
         <button class="filter-btn" data-filter="epic">Epic Games</button>
         <button class="filter-btn" data-filter="steam">Steam</button>
-        <button class="filter-btn" data-filter="hidden">Скрытые раздачи</button>
+        <button class="filter-btn" data-filter="hidden">Скрытые в магазине</button>
+        <button class="filter-btn" data-filter="keys">Ключи (сайты)</button>
         <button class="filter-btn" data-filter="upcoming">Скоро в Epic</button>
+        <button class="filter-btn archive-tab" data-filter="archive" id="archiveTabBtn">
+          📦 Архив (0)
+        </button>
       </div>
-      <input
-        type="search"
-        id="searchInput"
-        class="search-input"
-        placeholder="Поиск по названию..."
-      />
+
+      <div class="toolbar-right">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Поиск..."
+        />
+        <select id="sortSelect" class="select-input" aria-label="Сортировка">
+          <option value="default">По умолчанию</option>
+          <option value="ending">🔥 Скоро закончатся</option>
+          <option value="price">💎 Сначала дорогие</option>
+          <option value="rating">⭐ Лучший рейтинг</option>
+        </select>
+        <button type="button" id="viewToggleBtn" class="btn-secondary" title="Переключить вид">
+          ☰ Компактно
+        </button>
+        <button type="button" id="copyShareBtn" class="btn-secondary" title="Скопировать список для друзей">
+          📋 Поделиться
+        </button>
+      </div>
+    </section>
+
+    <section id="archivePanel" class="archive-panel hidden">
+      <div class="archive-panel-top">
+        <div>
+          <h2>📦 Мой архив (игры уже есть на аккаунте)</h2>
+          <p id="archiveSummary" class="subtitle"></p>
+        </div>
+        <div class="archive-io">
+          <button type="button" id="exportArchiveBtn" class="btn-secondary">
+            Экспорт JSON
+          </button>
+          <button type="button" id="importArchiveBtn" class="btn-secondary">
+            Импорт JSON
+          </button>
+          <input type="file" id="importArchiveFile" accept=".json" class="hidden" />
+        </div>
+      </div>
+
+      <form id="archiveAddForm" class="archive-add-form">
+        <input
+          type="text"
+          id="archiveAddInput"
+          class="search-input"
+          placeholder="Добавить игру в архив вручную (например: Control)..."
+          required
+        />
+        <button type="submit" class="btn-secondary">+ В архив</button>
+      </form>
     </section>
 
     <section id="dealsGrid" class="grid"></section>
 
+    <section id="archiveSavedSection" class="archive-saved hidden">
+      <h3>Остальные игры в архиве (сейчас не раздаются)</h3>
+      <div id="archiveSavedList" class="saved-chips"></div>
+    </section>
+
     <div id="emptyState" class="empty hidden">
-      По выбранному фильтру сейчас нет игр. Попробуй переключить вкладку или зайди после 21:05!
+      По выбранному фильтру сейчас нет игр.
     </div>
   </main>
 
   <footer class="container footer">
-    Данные обновляются автоматически каждый день • Steam (только -100%), Epic Official и GamerPower
+    Источники: Epic Official, Steam Store, GamerPower, CheapShark • Архив хранится локально
   </footer>
 
   <script src="app.js"></script>
