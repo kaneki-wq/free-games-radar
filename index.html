@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Games Radar — 100% скидки Steam и Epic</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div>
+        <h1>🎮 Free Games Radar</h1>
+        <p class="subtitle">Только игры со 100% скидкой (навсегда) в Steam и Epic Games Store</p>
+      </div>
+      <div class="status-box">
+        <div>Активно сейчас: <strong id="activeCount">0</strong></div>
+        <div class="updated" id="updatedAt">Обновление...</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="filters" role="group" aria-label="Фильтры">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="epic">Epic Games</button>
+        <button class="filter-btn" data-filter="steam">Steam</button>
+        <button class="filter-btn" data-filter="hidden">Скрытые раздачи</button>
+        <button class="filter-btn" data-filter="upcoming">Скоро в Epic</button>
+      </div>
+      <input
+        type="search"
+        id="searchInput"
+        class="search-input"
+        placeholder="Поиск по названию..."
+      />
+    </section>
+
+    <section id="dealsGrid" class="grid"></section>
+
+    <div id="emptyState" class="empty hidden">
+      По выбранному фильтру сейчас нет игр. Попробуй переключить вкладку или зайди после 21:05!
+    </div>
+  </main>
+
+  <footer class="container footer">
+    Данные обновляются автоматически каждый день • Steam (только -100%), Epic Official и GamerPower
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
