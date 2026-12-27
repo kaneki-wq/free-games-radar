@@ -17,7 +17,7 @@ const searchInput = document.getElementById("searchInput");
 const sortSelect = document.getElementById("sortSelect");
 const viewToggleBtn = document.getElementById("viewToggleBtn");
 const copyShareBtn = document.getElementById("copyShareBtn");
-
+const refreshBtn = document.getElementById("refreshBtn");
 const archiveTabBtn = document.getElementById("archiveTabBtn");
 const archivePanel = document.getElementById("archivePanel");
 const archiveSummary = document.getElementById("archiveSummary");
@@ -435,19 +435,41 @@ function renderAll() {
   emptyState.classList.toggle("hidden", filtered.length > 0);
 }
 
-async function loadDeals() {
+async function loadDeals(isManual = false) {
+  if (isManual && refreshBtn) {
+    refreshBtn.disabled = true;
+    refreshBtn.textContent = "⏳ Обновляю...";
+  }
+
   try {
-    const resp = await fetch(`data/deals.json?t=${Date.now()}`);
+    const resp = await fetch(`data/deals.json?t=${Date.now()}`, {
+      cache: "no-store",
+    });
     if (!resp.ok) throw new Error("Не удалось загрузить deals.json");
     const data = await resp.json();
 
     allDeals = Array.isArray(data.deals) ? data.deals : [];
     updatedAtEl.textContent = formatUpdatedAt(data.updated_at);
     renderAll();
+
+    if (isManual && refreshBtn) {
+      refreshBtn.textContent = "✅ Обновлено!";
+      setTimeout(() => {
+        refreshBtn.textContent = "🔄 Обновить";
+        refreshBtn.disabled = false;
+      }, 1500);
+    }
   } catch (err) {
     updatedAtEl.textContent = "Ошибка загрузки данных";
     renderAll();
     console.error(err);
+    if (isManual && refreshBtn) {
+      refreshBtn.textContent = "❌ Ошибка";
+      setTimeout(() => {
+        refreshBtn.textContent = "🔄 Обновить";
+        refreshBtn.disabled = false;
+      }, 1500);
+    }
   }
 }
 
@@ -556,6 +578,6 @@ importArchiveFile.addEventListener("change", async (e) => {
     importArchiveFile.value = "";
   }
 });
-
+refreshBtn.addEventListener("click", () => loadDeals(true));
 loadDeals();
 setInterval(renderAll, 60000);

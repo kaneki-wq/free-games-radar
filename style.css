@@ -505,3 +505,16 @@ h3 {
     align-items: stretch;
   }
 }
+.btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.footer-link {
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--text);
+}
