@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T16:52:02.730943+00:00",
-  "count_active": 2,
+  "updated_at": "2026-12-27T10:59:28.824796+00:00",
+  "count_active": 1,
   "deals": [
     {
       "id": "epic-up-c44e9c5a41fd409baca8acb28887ecd8",
@@ -29,7 +29,7 @@
       "is_key_giveaway": false,
       "original_price": "0",
       "price_value": 0.0,
-      "rating": 93,
+      "rating": null,
       "discount_percent": 100,
       "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
       "url": "https://store.epicgames.com/ru/p/unbeatable-e0ea49",
@@ -46,7 +46,7 @@
       "is_key_giveaway": true,
       "original_price": "$2.99",
       "price_value": 2.99,
-      "rating": 52,
+      "rating": null,
       "discount_percent": 100,
       "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
       "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
@@ -172,23 +172,6 @@
       "end_date": null,
       "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP ",
       "source": "Ключи (сторонний сайт)"
-    },
-    {
-      "id": "cs-5%2BMc7IHXNKt6mnRKhhenVWkbEAKOiY33%2FWuhd7HWyjw%3D",
-      "title": "Train Sim World 7: Metrolink Holiday Train Pack",
-      "store": "epic",
-      "status": "active",
-      "hidden": true,
-      "is_key_giveaway": false,
-      "original_price": "$5.99",
-      "price_value": 5.99,
-      "rating": null,
-      "discount_percent": 100,
-      "image": "https://cdn1.epicgames.com/offer/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7MetrolinkHolidayTrainPack_DovetailGames_DLC_S2_1200x1600-731889299e8045eea823973a6de48cca",
-      "url": "https://www.cheapshark.com/redirect?dealID=5%2BMc7IHXNKt6mnRKhhenVWkbEAKOiY33%2FWuhd7HWyjw%3D",
-      "end_date": null,
-      "description": "Скидка 100% в магазине (найдено через CheapShark).",
-      "source": "CheapShark"
     }
   ]
 }
