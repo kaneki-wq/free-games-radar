@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:50:27.280952+00:00",
+  "updated_at": "2026-12-28T07:56:59.227638+00:00",
   "count_active": 1,
   "deals": [
     {
@@ -36,6 +36,23 @@
       "end_date": "2026-12-29T16:00:00.000Z",
       "description": "Mystery Game 13 - Holiday Sale 2026",
       "source": "Epic Official"
+    },
+    {
+      "id": "gp-3919",
+      "title": "Two Skateboards Driving Simulator",
+      "store": "epic",
+      "status": "active",
+      "hidden": false,
+      "is_key_giveaway": true,
+      "original_price": "$1.79",
+      "price_value": 1.79,
+      "rating": null,
+      "discount_percent": 100,
+      "image": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+      "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+      "end_date": "2027-01-10T23:59:00+00:00",
+      "description": "Two Skateboards Driving Simulator is free on the Epic Games Store right now. Yes, you drive two skateboards at once — a small little driving sim that's exactly as chaotic as it sou",
+      "source": "Ключи (сторонний сайт)"
     },
     {
       "id": "gp-3555",
