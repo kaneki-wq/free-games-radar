@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:11:13.795256+00:00",
+  "updated_at": "2026-12-29T15:43:52.283267+00:00",
   "count_active": 1,
   "deals": [
     {
@@ -21,7 +21,25 @@
     },
     {
       "id": "epic-up-6530149f2d574e2a923fe059027e1473",
-      "title": "Mystery Game 14 - Holiday Sale 2026",
+      "title": "The Survivalists",
+      "store": "epic",
+      "status": "upcoming",
+      "hidden": false,
+      "is_key_giveaway": false,
+      "original_price": "0",
+      "price_value": 0.0,
+      "rating": null,
+      "discount_percent": 100,
+      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+      "url": "https://store.epicgames.com/ru/p/the-survivalists-a43bfc",
+      "start_date": "2026-12-29T16:00:00.000Z",
+      "end_date": "2026-12-30T16:00:00.000Z",
+      "description": "The Survivalists",
+      "source": "Epic Official"
+    },
+    {
+      "id": "epic-up-59e442a7230d4f5ea04d51c79d4eda1e",
+      "title": "Mystery Game 15 - Holiday Sale 2026",
       "store": "epic",
       "status": "upcoming",
       "hidden": false,
@@ -32,9 +50,9 @@
       "discount_percent": 100,
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "url": "https://store.epicgames.com/ru/p/[]",
-      "start_date": "2026-12-29T16:00:00.000Z",
-      "end_date": "2026-12-30T16:00:00.000Z",
-      "description": "Mystery Game 14 - Holiday Sale 2026",
+      "start_date": "2026-12-30T16:00:00.000Z",
+      "end_date": "2026-12-31T16:00:00.000Z",
+      "description": "Mystery Game 15 - Holiday Sale 2026",
       "source": "Epic Official"
     },
     {
