@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:02:32.258300+00:00",
+  "updated_at": "2026-12-29T22:07:54.128575+00:00",
   "count_active": 1,
   "deals": [
     {
@@ -36,23 +36,6 @@
       "end_date": "2026-12-31T16:00:00.000Z",
       "description": "Mystery Game 15 - Holiday Sale 2026",
       "source": "Epic Official"
-    },
-    {
-      "id": "gp-609",
-      "title": "Alien: Isolation",
-      "store": "epic",
-      "status": "active",
-      "hidden": false,
-      "is_key_giveaway": true,
-      "original_price": "$39.99",
-      "price_value": 39.99,
-      "rating": null,
-      "discount_percent": 100,
-      "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
-      "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
-      "end_date": "2026-12-29T23:59:00+00:00",
-      "description": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival h",
-      "source": "Ключи (сторонний сайт)"
     },
     {
       "id": "gp-3919",
