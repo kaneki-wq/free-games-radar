@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:04:48.743321+00:00",
+  "updated_at": "2026-12-31T17:48:45.920128+00:00",
   "count_active": 1,
   "deals": [
     {
@@ -20,20 +20,20 @@
       "source": "Epic Official"
     },
     {
-      "id": "gp-3922",
-      "title": "Another Crab's Treasure",
+      "id": "gp-3924",
+      "title": "Mark of the Deep (Mobile)",
       "store": "epic",
       "status": "active",
       "hidden": false,
       "is_key_giveaway": true,
-      "original_price": "$29.99",
-      "price_value": 29.99,
+      "original_price": "$19.99",
+      "price_value": 19.99,
       "rating": null,
       "discount_percent": 100,
-      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
-      "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-      "end_date": "2026-12-31T23:59:00+00:00",
-      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before De",
+      "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+      "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+      "end_date": "2027-01-07T23:59:00+00:00",
+      "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to",
       "source": "Ключи (сторонний сайт)"
     },
     {
@@ -68,23 +68,6 @@
       "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
       "end_date": "2027-01-02T23:59:00+00:00",
       "description": "Who does not like to dive deep into a dark and dangerous forest? Together After Dark is free on Epic Games Store until January 2! Together After Dark is a co-op survival game for 1",
-      "source": "Ключи (сторонний сайт)"
-    },
-    {
-      "id": "gp-3909",
-      "title": "Calico (Mobile)",
-      "store": "epic",
-      "status": "active",
-      "hidden": false,
-      "is_key_giveaway": true,
-      "original_price": "$11.99",
-      "price_value": 11.99,
-      "rating": null,
-      "discount_percent": 100,
-      "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-      "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-      "end_date": "2026-12-31T23:59:00+00:00",
-      "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill",
       "source": "Ключи (сторонний сайт)"
     },
     {
