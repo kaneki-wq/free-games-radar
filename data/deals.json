@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:35:27.525320+00:00",
+  "updated_at": "2026-12-31T00:25:44.914295+00:00",
   "count_active": 1,
   "deals": [
     {
@@ -154,23 +154,6 @@
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
       "end_date": "2027-01-09T23:59:00+00:00",
       "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
-      "source": "Ключи (сторонний сайт)"
-    },
-    {
-      "id": "gp-3716",
-      "title": "Dwarven Realms (Steam) Key",
-      "store": "steam",
-      "status": "active",
-      "hidden": false,
-      "is_key_giveaway": true,
-      "original_price": "$9.99",
-      "price_value": 9.99,
-      "rating": null,
-      "discount_percent": 100,
-      "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-      "end_date": null,
-      "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP ",
       "source": "Ключи (сторонний сайт)"
     }
   ]
